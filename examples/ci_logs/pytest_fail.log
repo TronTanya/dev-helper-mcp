@@ -1,0 +1,21 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.5, pytest-8.0.0, pluggy-1.3.0
+rootdir: /workspace/project
+collected 2 items
+
+tests/test_math.py F.                                                    [100%]
+
+=================================== FAILURES ===================================
+__________________________________ test_divide _________________________________
+
+    def test_divide():
+>       assert 1 / 0 == 0
+E       ZeroDivisionError: division by zero
+
+tests/test_math.py:5: ZeroDivisionError
+
+=========================== short test summary info ============================
+FAILED tests/test_math.py::test_divide - ZeroDivisionError: division by zero
+============================== 1 failed, 1 passed ==============================
+ERROR: InvocationError for command /workspace/.venv/bin/pytest (exited with code 1)
+
